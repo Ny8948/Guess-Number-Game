@@ -2,7 +2,7 @@
 
 A fun and interactive **Guess the Number Game** built using **HTML, CSS, and JavaScript**. The player must guess a randomly generated number between **1 and 100**. The game provides hints after each guess, tracks the player's score, counts attempts, and includes a timer.
 
----
+
 
 ## 📌 Features
 
@@ -29,7 +29,7 @@ A fun and interactive **Guess the Number Game** built using **HTML, CSS, and Jav
 * CSS3
 * JavaScript (ES6)
 
----
+
 
 ## 📂 Project Structure
 
